@@ -1,0 +1,36 @@
+@font-face {
+   font-family: 'setayesh';
+   src: url('../font/W_siavash.ttf');
+}
+
+
+
+body{
+      background-image: url('../img/Romantic\ Blush\ Ribbon\ and\ Rose\ Background.png');
+     background-repeat: no-repeat;
+     background-size: cover;
+     font-family:'setayesh';
+     
+  }
+.btn-solid {
+   border: 0px !important;
+   background-color: #feedef8c;
+   color: #A83258;
+}
+/* .slide{
+   height: 100px;
+   display: block;
+} */
+.carousel-item{
+   text-align: center;
+}
+.navbar{background-color: #fee9ebe0;}
+.drawer {
+   background-color: #feedef8c;
+}
+.row2{
+   height: 55px;
+   
+   font-weight: bold;
+   color: #A83258;
+}
